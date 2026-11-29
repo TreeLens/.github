@@ -23,6 +23,8 @@ TreeLens is a support tool, not a decision-maker. No tree enters the official in
 approval from a municipal technician, and the platform never decides interventions such as felling
 or pruning.
 
+Developed by Francisco Baptista, Inês Batista, Marcos Costa, Maria Quinteiro and Luís Correia, under the guidance of our advisors Prof. João Almeirda, Vicente Barros and Sebastião Teixeira.
+
 ## How it works
 
 1. A contribution is made. A citizen or a field surveyor photographs a tree. The location comes
